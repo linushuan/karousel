@@ -35,52 +35,54 @@ Here's the default ones:
 | Shortcut                 | Action                                                                                                                         |
 | ---                      | ---                                                                                                                            |
 | Meta+Space               | Toggle floating                                                                                                                |
-| Meta+A                   | Move focus left                                                                                                                |
-| Meta+D                   | Move focus right (Clashes with default KDE shortcuts, may require manual remapping)                                            |
-| Meta+W                   | Move focus up (Clashes with default KDE shortcuts, may require manual remapping)                                               |
-| Meta+S                   | Move focus down (Clashes with default KDE shortcuts, may require manual remapping)                                             |
+| Meta+H                   | Move focus left                                                                                                                |
+| Meta+L                   | Move focus right (Clashes with default KDE shortcuts, may require manual remapping)                                            |
+| Meta+K                   | Move focus up (Clashes with default KDE shortcuts, may require manual remapping)                                               |
+| Meta+J                   | Move focus down (Clashes with default KDE shortcuts, may require manual remapping)                                             |
 | (unassigned)             | Move focus to the next window in grid                                                                                          |
 | (unassigned)             | Move focus to the previous window in grid                                                                                      |
-| Meta+Home                | Move focus to start                                                                                                            |
-| Meta+End                 | Move focus to end                                                                                                              |
-| Meta+Shift+A             | Move window left (Moves window out of and into columns)                                                                        |
-| Meta+Shift+D             | Move window right (Moves window out of and into columns)                                                                       |
-| Meta+Shift+W             | Move window up                                                                                                                 |
-| Meta+Shift+S             | Move window down                                                                                                               |
+| Meta+Y                   | Move focus to start                                                                                                            |
+| Meta+U                   | Move focus to end                                                                                                              |
+| Meta+Shift+H             | Move window left (Moves window out of and into columns)                                                                        |
+| Meta+Shift+L             | Move window right (Moves window out of and into columns)                                                                       |
+| Meta+Shift+K             | Move window up                                                                                                                 |
+| Meta+Shift+J             | Move window down                                                                                                               |
 | (unassigned)             | Move window to the next position in grid                                                                                       |
 | (unassigned)             | Move window to the previous position in grid                                                                                   |
-| Meta+Shift+Home          | Move window to start                                                                                                           |
-| Meta+Shift+End           | Move window to end                                                                                                             |
+| Meta+Shift+Y             | Move window to start                                                                                                           |
+| Meta+Shift+U             | Move window to end                                                                                                             |
 | (unassigned)             | Increase window height upwards                                                                                                 |
 | (unassigned)             | Increase window height downwards                                                                                               |
 | Meta+X                   | Toggle stacked layout for focused column (Only the active window visible)                                                      |
-| Meta+Ctrl+Shift+A        | Move column left                                                                                                               |
-| Meta+Ctrl+Shift+D        | Move column right                                                                                                              |
-| Meta+Ctrl+Shift+Home     | Move column to start                                                                                                           |
-| Meta+Ctrl+Shift+End      | Move column to end                                                                                                             |
+| Meta+Ctrl+H              | Move column left                                                                                                               |
+| Meta+Ctrl+L              | Move column right                                                                                                              |
+| Meta+Ctrl+Y              | Move column to start                                                                                                           |
+| Meta+Ctrl+U              | Move column to end                                                                                                             |
 | (unassigned)             | Move column to the next desktop                                                                                                |
 | (unassigned)             | Move column to the previous desktop                                                                                            |
-| Meta+Ctrl++              | Increase column width                                                                                                          |
+| Meta+Ctrl+=              | Increase column width                                                                                                          |
 | Meta+Ctrl+-              | Decrease column width                                                                                                          |
 | (unassigned)             | Increase column width to maximum                                                                                               |
 | (unassigned)             | Decrease column width to minimum                                                                                               |
-| Meta+R                   | Cycle through preset column widths                                                                                             |
-| Meta+Shift+R             | Cycle through preset column widths in reverse                                                                                  |
-| Meta+Ctrl+X              | Equalize widths of visible columns                                                                                             |
-| Meta+Ctrl+A              | Squeeze left column onto the screen (Clashes with default KDE shortcuts, may require manual remapping)                         |
-| Meta+Ctrl+D              | Squeeze right column onto the screen                                                                                           |
+| (Meta+R)                 | Cycle through preset column widths (Clashes with default KDE shortcuts, may require manual remapping)                                                                                                                                       |
+| (Meta+Shift+R)           | Cycle through preset column widths in reverse (Clashes with default KDE shortcuts, may require manual remapping)                                                                                                                                                                                                                       |
+| (Meta+Ctrl+X)            | Equalize widths of visible columns (Clashes with default KDE shortcuts, may require manual remapping)                                                                                                                                                                                                                                  |
+| Meta+Ctrl+J              | Squeeze left column onto the screen (Clashes with default KDE shortcuts, may require manual remapping)                         |
+| Meta+Ctrl+K              | Squeeze right column onto the screen                                                                                           |
 | Meta+Alt+Return          | Center focused window (Scrolls so that the focused window is centered in the screen)                                           |
-| Meta+Alt+A               | Scroll one column to the left                                                                                                  |
-| Meta+Alt+D               | Scroll one column to the right                                                                                                 |
-| Meta+Alt+PgUp            | Scroll left                                                                                                                    |
-| Meta+Alt+PgDown          | Scroll right                                                                                                                   |
-| Meta+Alt+Home            | Scroll to start                                                                                                                |
-| Meta+Alt+End             | Scroll to end                                                                                                                  |
+| Alt+Shift+J              | Scroll one column to the left                                                                                                  |
+| Alt+Shift+K              | Scroll one column to the right                                                                                                 |
+| Alt+Shift+H              | Scroll left                                                                                                                    |
+| Alt+Shift+L              | Scroll right                                                                                                                   |
+| Alt+Shift+Y              | Scroll to start                                                                                                                |
+| Alt+Shift+U              | Scroll to end                                                                                                                  |
 | Meta+Ctrl+Return         | Move Karousel grid to the current screen                                                                                       |
 | (unassigned)             | Move this and all following columns to the next desktop                                                                        |
 | (unassigned)             | Move this and all following columns to the previous desktop                                                                    |
 | Meta+[N]                 | Move focus to column N (Clashes with default KDE shortcuts, may require manual remapping)                                      |
 | Meta+Shift+[N]           | Move window to column N (Requires manual remapping according to your keyboard layout, e.g. Meta+Shift+1 -> Meta+!)             |
-| Meta+Ctrl+Shift+[N]      | Move column to position N (Requires manual remapping according to your keyboard layout, e.g. Meta+Ctrl+Shift+1 -> Meta+Ctrl+!) |
+| Meta+Shift+F[N]          | Move column to position N (Requires manual remapping according to your keyboard layout, e.g. Meta+Ctrl+Shift+1 -> Meta+Ctrl+!) |
 | Meta+Ctrl+Shift+F[N]     | Move column to desktop N                                                                                                       |
-| Meta+Ctrl+Shift+Alt+F[N] | Move this and all following columns to desktop N                                                                               |
+| (Meta+Ctrl+Shift+Alt+F[N]) | Move this and all following columns to desktop N                                                                               |
+
+> Edit by linushuan at 6/25/26
