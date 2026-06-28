@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Karousel Bridge
+Exec=python3 /home/linuk/.local/bin/karousel-bridge.py
+Restart=on-failure
