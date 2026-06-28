@@ -175,6 +175,7 @@ class World {
         }
         this.clientManager.destroy();
         this.desktopManager.destroy();
+        this.screenResizedDelayer.destroy();
     }
 
     public onScreenResized() {
